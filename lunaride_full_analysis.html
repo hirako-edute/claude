@@ -1,0 +1,270 @@
+
+<style>
+.sec{margin-bottom:2rem}
+.sec-title{font-size:15px;font-weight:500;color:var(--color-text-primary);margin:0 0 10px;display:flex;align-items:center;gap:8px}
+.card{background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:1rem 1.25rem;margin-bottom:8px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.row{display:flex;justify-content:space-between;align-items:flex-start;padding:8px 0;border-bottom:0.5px solid var(--color-border-tertiary);gap:12px}
+.row:last-child{border-bottom:none}
+.row-label{font-size:13px;color:var(--color-text-primary);flex:1}
+.row-sub{font-size:11px;color:var(--color-text-secondary);margin-top:2px}
+.badge{display:inline-block;font-size:11px;padding:2px 8px;border-radius:var(--border-radius-md);font-weight:500;white-space:nowrap}
+.ok{background:var(--color-background-success);color:var(--color-text-success)}
+.warn{background:var(--color-background-warning);color:var(--color-text-warning)}
+.bad{background:var(--color-background-danger);color:var(--color-text-danger)}
+.info{background:var(--color-background-info);color:var(--color-text-info)}
+.gray{background:var(--color-background-secondary);color:var(--color-text-secondary)}
+.alert{border-radius:var(--border-radius-md);padding:10px 14px;font-size:13px;margin-bottom:8px;display:flex;gap:10px;align-items:flex-start;line-height:1.5}
+.a-bad{background:var(--color-background-danger);color:var(--color-text-danger)}
+.a-warn{background:var(--color-background-warning);color:var(--color-text-warning)}
+.a-ok{background:var(--color-background-success);color:var(--color-text-success)}
+.a-info{background:var(--color-background-info);color:var(--color-text-info)}
+.score-bar{height:6px;border-radius:3px;background:var(--color-background-secondary);margin-top:4px;overflow:hidden}
+.score-fill{height:100%;border-radius:3px}
+.lp-block{border-left:3px solid var(--color-border-info);padding:8px 12px;margin-bottom:8px;border-radius:0;background:var(--color-background-secondary)}
+.lp-num{font-size:11px;font-weight:500;color:var(--color-text-info);margin-bottom:2px}
+.lp-title{font-size:13px;font-weight:500;color:var(--color-text-primary)}
+.lp-body{font-size:12px;color:var(--color-text-secondary);margin-top:3px;line-height:1.5}
+.metric{background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:12px;text-align:center}
+.metric-val{font-size:22px;font-weight:500;color:var(--color-text-primary)}
+.metric-label{font-size:11px;color:var(--color-text-secondary);margin-top:2px}
+</style>
+
+<h2 class="sr-only">ルナライド総合分析：売れる可能性・良い点と課題・戦略・LP構成</h2>
+
+<div style="padding:1.5rem 0">
+
+  <div class="sec">
+    <p class="sec-title"><i class="ti ti-chart-bar" aria-hidden="true" style="font-size:16px"></i>売れる可能性の評価</p>
+    <div class="grid3" style="margin-bottom:10px">
+      <div class="metric">
+        <div class="metric-val" style="color:var(--color-text-danger)">低〜中</div>
+        <div class="metric-label">現状のまま販売した場合</div>
+      </div>
+      <div class="metric">
+        <div class="metric-val" style="color:var(--color-text-warning)">中</div>
+        <div class="metric-label">ギフト特化戦略に絞った場合</div>
+      </div>
+      <div class="metric">
+        <div class="metric-val" style="color:var(--color-text-success)">中〜高</div>
+        <div class="metric-label">保証延長＋戦略見直し後</div>
+      </div>
+    </div>
+    <div class="alert a-warn">
+      <i class="ti ti-alert-triangle" aria-hidden="true" style="font-size:16px;margin-top:1px;flex-shrink:0"></i>
+      <div>楽天の「バランスバイク 1歳」検索で上位表示されている競合3社はすべてレビューを持ち、価格も低い。新規出品でレビューゼロのまま最高価格（¥8,250）で横並びになると、<strong style="font-weight:500">クリック率・CVR共に著しく不利</strong>。「価格が高くてもギフト文脈なら選ばれる」という仮説を戦略の軸にする必要がある。</div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <p class="sec-title"><i class="ti ti-thumb-up" aria-hidden="true" style="font-size:16px"></i>良い点（訴求に使える要素）</p>
+    <div class="card">
+      <div class="row">
+        <div>
+          <div class="row-label">ギフト包装無料</div>
+          <div class="row-sub">競合3社すべて非対応。唯一の◎評価。贈り手の手間をゼロにする</div>
+        </div>
+        <span class="badge ok">◎ 独自優位</span>
+      </div>
+      <div class="row">
+        <div>
+          <div class="row-label">CE＋PSC 両方取得</div>
+          <div class="row-sub">ちびっこライダーはPSCのみ。国内外の二重認証は安全訴求で一歩上</div>
+        </div>
+        <span class="badge ok">優位</span>
+      </div>
+      <div class="row">
+        <div>
+          <div class="row-label">アルミフレーム</div>
+          <div class="row-sub">競合はスチール・ポリエチレン。軽量・錆びにくいという素材上の実質優位がある</div>
+        </div>
+        <span class="badge ok">優位</span>
+      </div>
+      <div class="row">
+        <div>
+          <div class="row-label">サドル前後2段階調整</div>
+          <div class="row-sub">バランスキッズバイクの悪レビュー「調整できればよかった」を直接解消できる</div>
+        </div>
+        <span class="badge ok">優位</span>
+      </div>
+      <div class="row">
+        <div>
+          <div class="row-label">1歳〜対応</div>
+          <div class="row-sub">バランスキッズバイクは1歳半〜。誕生日タイミングで選ばれる窓が広い</div>
+        </div>
+        <span class="badge info">部分優位</span>
+      </div>
+      <div class="row">
+        <div>
+          <div class="row-label">カゴ付き</div>
+          <div class="row-sub">ちびっこライダー・バランスキッズバイクにはなし。視覚的な差別化に使える</div>
+        </div>
+        <span class="badge info">部分優位</span>
+      </div>
+      <div class="row">
+        <div>
+          <div class="row-label">ナチュラルカラー4色</div>
+          <div class="row-sub">「インテリアに馴染む」「出しっぱなしでもおしゃれ」という口コミが欲しいカラー設計</div>
+        </div>
+        <span class="badge gray">中立</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <p class="sec-title"><i class="ti ti-alert-circle" aria-hidden="true" style="font-size:16px"></i>課題点（解決が必要な要素）</p>
+    <div class="card">
+      <div class="row">
+        <div>
+          <div class="row-label">保証7日間</div>
+          <div class="row-sub">業界最低水準。バランスキッズバイクは1年〜2年。「すぐ壊れたのに保証対象外」は避けたいレビューの筆頭</div>
+        </div>
+        <span class="badge bad">× 最優先課題</span>
+      </div>
+      <div class="row">
+        <div>
+          <div class="row-label">デザインがThinkMax（¥3,980）に酷似</div>
+          <div class="row-sub">検索結果で並んだとき「同じものが2倍の値段」と判断されるリスク。LPでは解決不可</div>
+        </div>
+        <span class="badge bad">× 構造的リスク</span>
+      </div>
+      <div class="row">
+        <div>
+          <div class="row-label">レビューゼロからのスタート</div>
+          <div class="row-sub">ちびっこライダー152件・バランスキッズバイク38件と並ぶ。初期売上獲得のためのレビュー施策が必要</div>
+        </div>
+        <span class="badge bad">× 新商品の構造問題</span>
+      </div>
+      <div class="row">
+        <div>
+          <div class="row-label">最高価格でアワードなし</div>
+          <div class="row-sub">ちびっこライダーはiF Design Award 2025他3冠。価格正当化の権威付けが競合に対して不在</div>
+        </div>
+        <span class="badge warn">△ 継続課題</span>
+      </div>
+      <div class="row">
+        <div>
+          <div class="row-label">耐荷重20kg（競合は25kg）</div>
+          <div class="row-sub">実用上は1〜3歳の平均体重をクリアするが、スペック比較で劣って見える</div>
+        </div>
+        <span class="badge warn">△ 軽微</span>
+      </div>
+      <div class="row">
+        <div>
+          <div class="row-label">開始時カラーが3色</div>
+          <div class="row-sub">競合最多のちびっこライダーは10色。選択肢の少なさはギフト購買の機会損失につながる</div>
+        </div>
+        <span class="badge warn">△ 軽微</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <p class="sec-title"><i class="ti ti-map" aria-hidden="true" style="font-size:16px"></i>戦略立案</p>
+
+    <div class="alert a-ok">
+      <i class="ti ti-flag" aria-hidden="true" style="font-size:16px;margin-top:1px;flex-shrink:0"></i>
+      <div><strong style="font-weight:500">基本方針：「1歳誕生日 完結型ギフト」として土俵を固定する。</strong> ちびっこライダーと機能・価格で競わず、「贈る体験ごと完結している唯一の商品」という軸に特化する。</div>
+    </div>
+
+    <div class="card">
+      <div class="row">
+        <div>
+          <div class="row-label" style="font-weight:500">戦わない相手を決める</div>
+          <div class="row-sub">ちびっこライダーとは正面対決しない。アワード・レビュー・価格・機能すべて現時点で劣る。比較訴求をするほど不利になる</div>
+        </div>
+        <span class="badge bad">競合除外</span>
+      </div>
+      <div class="row">
+        <div>
+          <div class="row-label" style="font-weight:500">暗に優位に立つ相手を決める</div>
+          <div class="row-sub">バランスキッズバイクの悪レビュー「1歳には大きすぎる」「サドル調整できない」を名指しせずに解消する訴求が有効</div>
+        </div>
+        <span class="badge ok">差別化軸</span>
+      </div>
+      <div class="row">
+        <div>
+          <div class="row-label" style="font-weight:500">流入キーワードをギフト系に絞る</div>
+          <div class="row-sub">「バランスバイク 安い」ではなく「1歳 誕生日プレゼント 男の子/女の子」「孫 1歳 プレゼント」で勝負する</div>
+        </div>
+        <span class="badge ok">SEO・広告軸</span>
+      </div>
+      <div class="row">
+        <div>
+          <div class="row-label" style="font-weight:500">初期レビュー獲得を最優先施策にする</div>
+          <div class="row-sub">レビューゼロは致命傷。既存顧客への案内・レビュー投稿キャンペーンを販売開始と同時に設計する</div>
+        </div>
+        <span class="badge warn">初期必須施策</span>
+      </div>
+      <div class="row">
+        <div>
+          <div class="row-label" style="font-weight:500">保証期間の延長交渉を先に行う</div>
+          <div class="row-sub">LP制作より優先度が高い。7日間のままでは「高いのに保証が短い」という最悪のレビューを構造的に生み出す</div>
+        </div>
+        <span class="badge bad">LP前に解決</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <p class="sec-title"><i class="ti ti-file-description" aria-hidden="true" style="font-size:16px"></i>LP掲載内容の設計</p>
+
+    <div style="margin-bottom:12px">
+      <div style="font-size:12px;font-weight:500;color:var(--color-text-secondary);margin-bottom:8px">掲載すべきセクション（優先順）</div>
+
+      <div class="lp-block">
+        <div class="lp-num">01 ファーストビュー</div>
+        <div class="lp-title">「贈る気持ちを、形にする」</div>
+        <div class="lp-body">名入れ＋ラッピング無料という「ギフト完結」を最初に打ち出す。「1歳の誕生日に特別な1台を」という感情的な入口を作る</div>
+      </div>
+
+      <div class="lp-block">
+        <div class="lp-num">02 安全性の訴求</div>
+        <div class="lp-title">CE＋PSC 二重認証</div>
+        <div class="lp-body">「国内・海外どちらの安全基準もクリア」という表現で、不安を先回りして解消する。PSCページへの内部導線を設ける</div>
+      </div>
+
+      <div class="lp-block">
+        <div class="lp-num">03 ギフト体験の可視化</div>
+        <div class="lp-title">名入れ無料＋ラッピング無料＋すぐ贈れる</div>
+        <div class="lp-body">「注文してそのまま贈れる」「名前入りで世界に1台」を具体的に見せる。箱・ラッピングの実物画像が効果的</div>
+      </div>
+
+      <div class="lp-block">
+        <div class="lp-num">04 1歳から乗れる根拠</div>
+        <div class="lp-title">サドル2段階調整＋2.1kg軽量設計</div>
+        <div class="lp-body">「1歳でも扱える軽さ」「成長に合わせてサドル調整できるから長く使える」。バランスキッズバイクの悪レビューを暗に解消する</div>
+      </div>
+
+      <div class="lp-block">
+        <div class="lp-num">05 室内安心設計</div>
+        <div class="lp-title">床を傷つけないEVAタイヤ＋静音</div>
+        <div class="lp-body">マンション・フローリング住まいの親の不安に直接応える。「置きっぱなしでも部屋に馴染む」デザイン性も合わせて訴求</div>
+      </div>
+
+      <div class="lp-block">
+        <div class="lp-num">06 素材・品質感</div>
+        <div class="lp-title">アルミフレームの軽さと耐久性</div>
+        <div class="lp-body">「錆びにくい」「長く使える」を素材から語ることで、価格の正当性を補強する</div>
+      </div>
+    </div>
+
+    <div style="margin-top:12px">
+      <div style="font-size:12px;font-weight:500;color:var(--color-text-secondary);margin-bottom:8px">LP上で触れるべきでない・注意が必要な内容</div>
+      <div class="alert a-bad">
+        <i class="ti ti-ban" aria-hidden="true" style="font-size:16px;margin-top:1px;flex-shrink:0"></i>
+        <div><strong style="font-weight:500">保証7日間は積極的に載せない。</strong> 競合比較で突っ込まれる最大の弱点。「安心の1年保証」と訴求する競合と同じ画面に載れば即比較負けする。載せるなら交渉後に延長してから。</div>
+      </div>
+      <div class="alert a-bad">
+        <i class="ti ti-ban" aria-hidden="true" style="font-size:16px;margin-top:1px;flex-shrink:0"></i>
+        <div><strong style="font-weight:500">競合との比較表は作らない。</strong> 価格・レビュー数・色数のどの軸でも現時点では不利。比較するほど選ばれない理由を顧客に提示することになる。</div>
+      </div>
+      <div class="alert a-warn">
+        <i class="ti ti-alert-triangle" aria-hidden="true" style="font-size:16px;margin-top:1px;flex-shrink:0"></i>
+        <div><strong style="font-weight:500">「音が鳴らない・ライトがない」は放置しない。</strong> ちびっこライダーとの比較で気になる顧客が必ず出る。「電子音のない静かな環境で遊べる」と積極的にフレーミングして先手を打つ。</div>
+      </div>
+    </div>
+  </div>
+
+</div>
